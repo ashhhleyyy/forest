@@ -6,7 +6,6 @@
     fluffychat
 
     krita
-    clementine
     spotify
   ];
 

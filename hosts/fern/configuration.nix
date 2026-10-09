@@ -72,7 +72,6 @@
   programs.zoom-us.enable = true;
 
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.clementine.ipod = true;
 
   services.udev.extraRules = ''
     SUBSYSTEM=="usb", ATTRS{idVendor}=="0416", ATTRS{idProduct}=="5011", MODE="0664", GROUP="dialout"
