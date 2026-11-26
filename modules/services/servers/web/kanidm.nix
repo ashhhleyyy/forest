@@ -31,7 +31,7 @@ in
 
   config = {
     services.kanidm = lib.mkIf (cfg.server.enable || cfg.client.enable) {
-      package = pkgs.kanidm_1_11;
+      package = pkgs.kanidm_1_12;
 
       server = lib.mkIf cfg.server.enable {
         enable = true;
