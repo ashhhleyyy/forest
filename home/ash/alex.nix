@@ -6,6 +6,7 @@
 }:
 {
   home.packages = with pkgs; [
+    gram
     obsidian
     libresprite
     kdePackages.korganizer
