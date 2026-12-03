@@ -31,7 +31,7 @@ in
           settings = {
             registry = [
               {
-                prefix = "jessica:5000";
+                location = "jessica:5000";
                 insecure = true;
               }
             ];

@@ -24,7 +24,7 @@ in
     };
 
     virtualisation.oci-containers.containers.iceshrimp = {
-      image = "jessica:5000/withdrawal:2026.5.5.shorks1";
+      image = "jessica:5000/withdrawal:2026.12.1.shorks1";
       autoStart = false;
       environment = {
         NODE_ENV = "production";
