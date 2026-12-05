@@ -1,7 +1,7 @@
 {
   inputs = {
     nixpkgs-stable = {
-      url = "github:NixOS/nixpkgs/nixos-26.05";
+      url = "github:NixOS/nixpkgs/nixos-26.11";
     };
 
     nixpkgs-unstable = {
@@ -9,7 +9,7 @@
     };
 
     home-manager-stable = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
 
@@ -129,6 +129,9 @@
         niri-flake.nixosModules.niri
         nixocaine.nixosModules.default
         ./modules
+      ];
+      base-modules-darwin = [
+        overlays-module
       ];
     in
     {
@@ -272,7 +275,21 @@
       };
 
       darwinConfigurations.lillie = nix-darwin.lib.darwinSystem {
-        modules = [ ./darwin/lillie/configuration.nix ];
+        modules = base-modules-darwin ++ [
+          ./darwin/lillie/configuration.nix
+          home-manager-unstable.darwinModules.home-manager
+          {
+            home-manager.useGlobalPkgs = true;
+            home-manager.useUserPackages = true;
+            home-manager.users.lucy = { ... }: {
+              imports = [
+                fsh.homeModules.fsh
+                ./home/ash
+                ./home/ash/desktop.nix
+              ];
+            };
+          }
+        ];
       };
     }
     // flake-utils.lib.eachDefaultSystem (

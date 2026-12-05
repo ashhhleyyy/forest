@@ -1,4 +1,4 @@
-{ ... }: {
+{ config, lib, ... }: {
   imports = [
     ./boot
     ./common
@@ -10,4 +10,12 @@
   ];
 
   disabledModules = [ "services/networking/iocaine.nix" ];
+
+  options.isDarwin = lib.mkOption {
+    type = lib.types.bool;
+  };
+
+  config = {
+    isDarwin = config.nixpkgs.hostPlatform == "aarch64-darwin";
+  };
 }

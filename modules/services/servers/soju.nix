@@ -26,10 +26,7 @@ in
       hostName = "${config.networking.hostName}.net.isnt-a.top";
       adminSocket.enable = true;
       # we store in the db
-      enableMessageLogging = false;
-      extraConfig = ''
-        message-store db
-      '';
+      messageStoreDriver = "db";
       tlsCertificate = "${tls-dir}/fullchain.pem";
       tlsCertificateKey = "${tls-dir}/key.pem";
     };

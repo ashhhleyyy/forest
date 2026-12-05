@@ -24,7 +24,6 @@ in
         ];
         dnsProvider = "pdns";
         environmentFile = config.age.secrets."servfail-token".path;
-        dnsPropagationCheck = true;
       };
     };
   };

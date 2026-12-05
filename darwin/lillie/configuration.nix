@@ -7,6 +7,16 @@
 
   environment.systemPackages = with pkgs; [
     openssh
+    awscli2
+  ];
+
+  users.users.lucy = {
+    shell = pkgs.fish;
+    home = "/Users/lucy";
+  };
+
+  environment.shells = [
+    pkgs.fish
   ];
 
   programs.fish.enable = true;

@@ -24,5 +24,19 @@
     kdePackages.qtwebengine
     rtl-sdr
     signal-desktop
+
+    firefox
+    dino
+    thunderbird
+    vlc
+    unrar # for ark
+    ghidra
+    keepassxc
+    vlc
+    rpi-imager
+    kdePackages.kcolorchooser
+
+    kdePackages.krfb
+    kdePackages.krdc
   ];
 }
