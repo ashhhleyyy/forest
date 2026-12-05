@@ -59,8 +59,9 @@
     };
 
     nixocaine = {
-      url = "git+https://git.madhouse-project.org/iocaine/nixocaine?ref=e1ce1e28fabd2e27dd95066b9fadc3fecb8b4b42";
+      url = "git+https://git.madhouse-project.org/iocaine/nixocaine?ref=stable";
       inputs.nixpkgs.follows = "nixpkgs-stable";
+      inputs.iocaine-stable.url = "git+https://git.eduwoem.org/ash/iocaine?ref=iocaine-3.x";
     };
 
     git-in = {
