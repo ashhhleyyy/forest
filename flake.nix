@@ -18,6 +18,11 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
+    nix-darwin = {
+      url = "github:nix-darwin/nix-darwin/master";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
     fsh = {
       url = "github:ashhhleyyy/fsh";
       inputs.nixpkgs.follows = "nixpkgs-stable";
@@ -77,6 +82,7 @@
       nixpkgs-unstable,
       home-manager-stable,
       home-manager-unstable,
+      nix-darwin,
       fsh,
       aci,
       vscode-extensions,
@@ -263,6 +269,10 @@
             };
           }
         ];
+      };
+
+      darwinConfigurations.lillie = nix-darwin.lib.darwinSystem {
+        modules = [ ./darwin/lillie/configuration.nix ];
       };
     }
     // flake-utils.lib.eachDefaultSystem (
