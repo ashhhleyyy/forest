@@ -398,8 +398,9 @@
         "url": "https://git.eduwoem.org/ash/iocaine"
       },
       "original": {
-        "type": "tarball",
-        "url": "https://git.madhouse-project.org/iocaine/iocaine/archive/iocaine-3.6.0.tar.gz"
+        "ref": "iocaine-3.x",
+        "type": "git",
+        "url": "https://git.eduwoem.org/ash/iocaine"
       }
     },
     "nam-shub-of-enki": {
@@ -531,18 +532,18 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1794607438,
-        "narHash": "sha256-CYt6dmUrbm1Zra7EW93duUygrq0OSTBf9/lH2vVj3rE=",
+        "lastModified": 1796498722,
+        "narHash": "sha256-6+gu+qKb4QGyoj0+jn6kbeYj/eFgmX8Jj6TkVaDs070=",
         "ref": "stable",
-        "rev": "9a125505ab7bc7a4f23d9cfebbd133e6b0b74d17",
-        "revCount": 148,
+        "rev": "df374466c91db6d951f68db12347d79229bd3346",
+        "revCount": 149,
         "type": "git",
-        "url": "https://git.madhouse-project.org/iocaine/nixocaine"
+        "url": "https://git.eduwoem.org/ash/nixocaine"
       },
       "original": {
         "ref": "stable",
         "type": "git",
-        "url": "https://git.madhouse-project.org/iocaine/nixocaine"
+        "url": "https://git.eduwoem.org/ash/nixocaine"
       }
     },
     "nixpkgs": {
