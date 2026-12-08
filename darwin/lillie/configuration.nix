@@ -19,5 +19,12 @@
     pkgs.fish
   ];
 
+  fonts.packages = with pkgs; [
+    (nerd-fonts.jetbrains-mono)
+    maple-mono.NF
+  ];
+
+  security.pam.services.sudo_local.touchIdAuth = true;
+
   programs.fish.enable = true;
 }
