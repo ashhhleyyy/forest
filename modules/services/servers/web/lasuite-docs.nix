@@ -48,6 +48,7 @@ in
         LOGIN_REDIRECT_URL = "https://docs.ashhhleyyy.dev";
       };
       yhub.settings = {
+        LEGACY_S3_BUCKET_NAME = "docs-media";
         LEGACY_S3_ENDPOINT_URL = "https://s3-garage.service.isnt-a.top";
         PORT = 3009;
       };
