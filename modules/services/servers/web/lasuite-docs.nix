@@ -31,6 +31,7 @@ in
         DJANGO_ALLOWED_HOSTS = cfg.domain;
 
         AWS_S3_ENDPOINT_URL = "https://s3-garage.service.isnt-a.top";
+        LEGACY_S3_ENDPOINT_URL = "https://s3-garage.service.isnt-a.top";
         AWS_S3_REGION_NAME = "garage";
         AWS_STORAGE_BUCKET_NAME = "docs-media";
 
