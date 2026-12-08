@@ -49,6 +49,9 @@ in
         LOGIN_REDIRECT_URL = "https://docs.ashhhleyyy.dev";
       };
     };
+
+    systemd.services.lasuite-docs-yhub-server.serviceConfig.environmentFile = config.services.lasuite-docs.environmentFile;
+
     services.nginx.virtualHosts.${cfg.domain} = {
       listen = [
         {
