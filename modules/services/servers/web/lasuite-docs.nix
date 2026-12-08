@@ -50,6 +50,7 @@ in
       yhub.settings = {
         LEGACY_S3_BUCKET_NAME = "docs-media";
         LEGACY_S3_ENDPOINT_URL = "https://s3-garage.service.isnt-a.top";
+        LEGACY_S3_REGION_NAME = "garage";
         PORT = 3009;
       };
     };
