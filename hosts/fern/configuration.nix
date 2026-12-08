@@ -8,6 +8,9 @@
       enable = true;
       timerConfig.OnCalendar = "*-*-* 00:00:00";
       paths = [ "/projects" ];
+      exclude = [
+        "/home/*/nb"
+      ];
     };
     boot.grub = {
       enable = true;
