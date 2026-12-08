@@ -49,6 +49,7 @@ in
       };
       yhub.settings = {
         LEGACY_S3_ENDPOINT_URL = "https://s3-garage.service.isnt-a.top";
+        PORT = 3009;
       };
     };
 
