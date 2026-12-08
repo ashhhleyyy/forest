@@ -50,7 +50,7 @@ in
       };
     };
 
-    systemd.services.lasuite-docs-yhub-server.serviceConfig.environmentFile = config.services.lasuite-docs.environmentFile;
+    systemd.services.lasuite-docs-yhub-server.serviceConfig.EnvironmentFile = config.services.lasuite-docs.environmentFile;
 
     services.nginx.virtualHosts.${cfg.domain} = {
       listen = [
